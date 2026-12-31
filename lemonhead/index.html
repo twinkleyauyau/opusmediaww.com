@@ -14,6 +14,10 @@
 @media(max-width:700px){.app-header{min-height:55px;padding:10px 16px 3px}.header-button{min-height:42px;padding:8px 14px;font-size:14px}.header-button>span{font-size:21px}.session-strip{padding:7px 16px 0}.rule-chips{gap:7px;flex-wrap:nowrap}.rule-chips span{font-size:13px;padding:8px 11px;white-space:nowrap}.view-tabs{max-width:none;margin:33px 16px 30px;padding:4px;gap:4px;min-height:59px;background:#FDF1AE}.view-tabs button{min-height:51px;font-size:18px}.view-tabs #entrytab{padding-left:65px;padding-right:10px}.tab-mascot{left:-3px;width:77px;height:102px;transform:translateY(-47%)}main{max-width:600px;padding:0 12px 20px}.ledger,.summary-view{border-radius:23px}.ledgerhead{padding:21px 19px 17px}.title-line h1{font-size:27px}.ledgerhead p{font-size:14px;color:#675B41}.record-navigation{margin:0 11px;border:0;border-radius:15px;background:#FFF9DC;padding:3px 6px}.record-navigation>button{min-height:44px;font-size:14px;padding:8px}.round-select select{background:transparent;font-size:14px}.tablewrap{max-height:none;min-height:0;padding:0 19px}.selected-row .player-cell,.selected-row .dealer-cell{background:white}.number-box input{background:#FFFDF5;border-color:#DCC66B;color:#352F25}.number-box input:focus{background:#FFFEF6;outline-color:#7B954D}.number-box input::placeholder{color:#94876A}.sign-toggle{background:#FFF6CE;border-color:transparent;color:#514225}.action-bar{padding:14px 17px max(14px,env(safe-area-inset-bottom));background:white;border-color:#F0E8C7}.action-bar .primary{min-height:49px;border-radius:14px;font-size:15px;font-weight:750}.action-context>span{font-size:13px}.action-context small{color:#6E634B;font-size:12px}.entry-secondary{padding:8px 3px}.entry-secondary button{color:#625331}.dealer-tag{background:#FFF1A6!important;border-color:transparent!important;color:#6A5510!important}.dealer-result output{color:#68521A}.summary-view{padding:24px 22px}.archive-panel{background:#FFF8D7;border-color:#C3AA50;margin-top:12px}.archive-row span:last-child{color:#6F6240}dialog{padding:20px}}
 @media(max-width:360px){.app-header{padding-right:13px}.session-strip{padding-left:12px;padding-right:12px}.rule-chips{gap:5px}.rule-chips span{font-size:12px;padding:7px 9px}.view-tabs{margin:32px 13px 29px;min-height:56px}.view-tabs button{min-height:48px;font-size:17px}.view-tabs #entrytab{padding-left:59px;padding-right:7px}.tab-mascot{width:70px;height:93px;left:-3px}main{padding-left:9px;padding-right:9px}.title-line h1{font-size:25px}.ledgerhead{padding-left:15px;padding-right:15px}.tablewrap{padding-left:15px;padding-right:15px}.record-navigation>button{font-size:13px}.round-select select{font-size:13px}}
 
+/* Mascot: gentle tilt and soft shadow, without white outline. */
+.tab-mascot{transform:translateY(-48%) rotate(-8deg);filter:drop-shadow(0 3px 3px #5B4B2126);transform-origin:center 60%;pointer-events:none}
+@media(max-width:700px){.tab-mascot{transform:translateY(-47%) rotate(-8deg)}}
+
 </style>
 <link rel="canonical" href="https://opusmediaww.com/lemonhead/">
 <meta property="og:url" content="https://opusmediaww.com/lemonhead/">
@@ -26,12 +30,12 @@
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="淺黃色紙感背景，左邊歪咀笑檸檬大頭近鏡輕疊牌枱，右邊三隻檸檬圍枱，枱面有三張牌。">
+<meta property="og:image:alt" content="四隻圓眼歪咀笑檸檬揸住撲克牌，綠帽分別有葵扇、階磚、紅心同梅花；左邊大頭近鏡，右邊三隻圍枱。">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="檸檬頭 Lemon Head · 牌局記分">
 <meta name="twitter:description" content="手機及電腦牌局記分，自動儲存、計數同轉莊。">
 <meta name="twitter:image" content="https://opusmediaww.com/lemonhead/og-image.png">
-<meta name="twitter:image:alt" content="淺黃色紙感背景，左邊歪咀笑檸檬大頭近鏡輕疊牌枱，右邊三隻檸檬圍枱，枱面有三張牌。">
+<meta name="twitter:image:alt" content="四隻圓眼歪咀笑檸檬揸住撲克牌，綠帽分別有葵扇、階磚、紅心同梅花；左邊大頭近鏡，右邊三隻圍枱。">
 </head>
 <body>
 <header class="app-header"><span class="sr-only">檸檬頭 Lemon Head</span><button id="settings" class="header-button"><span aria-hidden="true">⚙︎</span>設定</button></header>
